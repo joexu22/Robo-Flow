@@ -1,5 +1,7 @@
 # Robo-Flow
 
+> **Archive note.** This repo is an idea fossil, not an active product. Computer use is now a default capability across the major labs, and the name collides with [Roboflow](https://roboflow.com/) — the computer-vision company that was always the unused lever (train an eye, then steer the desktop). The next name is **RobotFlow**: the same harvest loop, lifted off the monitor — a person running a team of robots that mine the real world, the way a generation once ran a team of bots in RuneScape. The other kids’ school is *Steal a Brainrot* (own the meme that prints); the hope is hunter-gatherer and builder games raise operators, not just landlords of attention. Read [The Power of Names](The-Power-of-Names.md) for why the name mattered, why this desktop should stay retired, what the next twenty-five years are for, and why what remains here is philosophy as source code — thoughts an agent can scan, sit with, and maybe implement.
+
 The goal of Robo-Flow is not just to build an Artificial General Intelligence (AGI), but to build an AGI capable of entering a creative flow state to help humans build and create.
 
 ## The Core Concept: A Desktop Hypervisor
